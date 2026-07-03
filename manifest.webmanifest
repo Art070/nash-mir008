@@ -1,0 +1,31 @@
+{
+  "name": "Наш мир",
+  "short_name": "Наш мир",
+  "description": "Личное приложение для пары: воспоминания, планы, чат, вопросы и игры.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0808",
+  "theme_color": "#0a0808",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Календарь",
+      "url": "./index.html#calendar",
+      "description": "Открыть календарь воспоминаний"
+    },
+    {
+      "name": "Мечты",
+      "url": "./index.html#dreams",
+      "description": "Открыть список общих мечт"
+    }
+  ]
+}
